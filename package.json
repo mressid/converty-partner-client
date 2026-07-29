@@ -1,0 +1,22 @@
+{
+  "name": "converty-partner-client",
+  "version": "0.1.0",
+  "description": "TypeScript client for the Converty Partner API (image upload + product creation)",
+  "license": "UNLICENSED",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "engines": {
+    "node": ">=18",
+    "bun": ">=1.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "example": "bun run examples/upload-product.example.ts",
+    "upload": "bun run scripts/upload-products.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "typescript": "^5.5.4"
+  }
+}
