@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Sample Product One",
+    "sku": "SKU-001",
+    "price": 60,
+    "comparePrice": 65,
+    "cost": 30,
+    "deliveryPrice": 7,
+    "deliveryCost": 7,
+    "description": "<p>Sample description for product one.</p>",
+    "categories": ["6a5c113f73e9a2a672f68ff4"]
+  },
+  {
+    "name": "Sample Product Two",
+    "sku": "SKU-002",
+    "price": 40,
+    "comparePrice": 45,
+    "cost": 20,
+    "deliveryPrice": 7,
+    "deliveryCost": 7,
+    "description": "<p>Sample description for product two.</p>"
+  }
+]
